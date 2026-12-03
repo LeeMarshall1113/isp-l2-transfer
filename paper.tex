@@ -1,0 +1,222 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+
+\title{From $\ell^2$ to every Banach space with a complemented Hilbert subspace:\\ transitive operators by factorization}
+\author{Lee Marshall}
+\date{3 December 2026}
+
+\begin{document}
+\begin{abstract}
+Let \(X\) be a separable complex Banach space containing a complemented
+subspace isomorphic to \(\ell^2\), and let \(Q\) be a bounded operator on
+\(\ell^2\) with no non-trivial closed invariant subspace. For some
+\(\lambda\in\sigma(Q)\) (\(\lambda=0\) if \(Q\) is quasinilpotent) we construct
+bounded injective operators \(A\colon X\to\ell^2\) and
+\(B\colon\ell^2\to X\), with \(B\) of dense range, such that \(AB\) is
+unitarily equivalent to \(Q-\lambda\). Then \(BA+\lambda\) has no
+non-trivial closed invariant subspace on \(X\) and
+\(\sigma(BA+\lambda)=\sigma(Q)\). So if \(\ell^2\) carries a transitive
+operator, as claimed by Claude (Anthropic), then so do \(L^p\) of every
+semifinite von Neumann algebra with separable predual having a diffuse
+part or a type \(\mathrm I_\infty\) summand, \(1<p<\infty\), the reflexive
+Orlicz spaces and the Lorentz spaces \(L_{p,q}[0,1]\), \(1<p,q<\infty\), on
+\([0,1]\), and many other spaces; with a quasinilpotent input the outputs
+are quasinilpotent. Conversely, any space through which a non-compact
+Hilbert-space operator factors has a complemented copy of \(\ell^2\).
+\end{abstract}
+\maketitle
+
+All spaces are complex. An operator is \emph{transitive} if its only
+closed invariant subspaces are \(\{0\}\) and the whole space.
+
+\section{The transfer lemma}
+
+\begin{lemma}\label{lem:BA}
+Let \(A\colon X\to H\) and \(B\colon H\to X\) be bounded operators between
+Banach spaces, with \(A\) injective and \(B\) of dense range. If \(AB\) is
+transitive on \(H\), then \(BA\) is transitive on \(X\), and
+\(\sigma(BA)\setminus\{0\}=\sigma(AB)\setminus\{0\}\).
+\end{lemma}
+This lemma is standard in spirit (compare the treatment of \(AB\) and \(BA\)
+in Jung--Ko--Pearcy, \emph{Aluthge transforms of operators}, and in
+Sz.-Nagy--Foia\c{s}); we include the two-line proof.
+
+\begin{proof}
+Let \(M\ne\{0\}\) be a closed \(BA\)-invariant subspace. Then
+\(\overline{AM}\) is \(AB\)-invariant, since \(AB(Am)=A(BAm)\in AM\), and it is
+non-zero because \(A\) is injective. Hence \(\overline{AM}=H\). Since
+\(B(AM)\subseteq M\) and \(B\) is continuous with dense range,
+\(X=\overline{B(H)}=\overline{B(\overline{AM})}\subseteq M\). The spectral
+statement is the classical identity for \(AB\) and \(BA\).
+\end{proof}
+
+\section{The factorization}
+
+\begin{theorem}\label{thm:main}
+Let \(X\) be a separable Banach space with a complemented subspace
+isomorphic to \(\ell^2\), and let \(Q\) be a transitive operator on a
+separable infinite-dimensional Hilbert space \(H\). There are
+\(\lambda\in\sigma(Q)\), with \(\lambda=0\) if \(Q\) is quasinilpotent, bounded
+injective \(A\colon X\to H\) and \(B\colon H\to X\), with \(B\) of dense
+range, and a unitary \(V\) on \(H\), such that \(AB=V^*(Q-\lambda)V\).
+Consequently \(S=BA+\lambda\) is transitive on \(X\) and \(\sigma(S)=\sigma(Q)\);
+in particular \(S\) is quasinilpotent if \(Q\) is.
+\end{theorem}
+
+\begin{proof}
+\emph{Reduction.} For \(\lambda\in\mathbb C\), \(Q-\lambda\) has the same
+invariant subspaces as \(Q\), and \(BA\) and \(BA+\lambda\) have the same
+invariant subspaces. Fix \(\lambda\in\sigma(Q)\) (\(\lambda=0\) if \(Q\) is
+quasinilpotent) and write \(Q\) for \(Q-\lambda\) until the last paragraph;
+it is transitive, non-zero (the zero operator is not transitive in
+dimension \(>1\)) and not invertible.
+
+\emph{Properties of \(Q\).} \(Q\) is injective with dense range, since
+\(\ker Q\) and \(\overline{QH}\) are invariant; hence \(Q^*\) is injective
+with dense range too. The range of \(Q^*\) is not closed, since otherwise
+\(Q^*\), and so \(Q\), would be invertible. An injective operator that is
+bounded below on a closed subspace of finite codimension has closed range,
+so \(Q^*\) is not bounded below on any such subspace.
+
+\emph{Choice of a small orthonormal sequence inside \(QH\).} Fix
+\(\delta_n>0\) (chosen below, after the Markushevich basis and the
+\(c_n\)). We choose orthonormal \(g_1,g_2,\ldots\) in the dense
+subspace \(QH\) with \(\|Q^*g_n\|\le\delta_n\). Given \(g_1,\ldots,g_{n-1}\),
+pick a unit \(g'\perp g_1,\ldots,g_{n-1}\) with \(\|Q^*g'\|<\delta_n/3\);
+pick \(g''\in QH\) with \(\|g''-g'\|\le\eta\); set
+\(g'''=g''-\sum_{k<n}\ip{g''}{g_k}g_k\), which lies in \(QH\) because each
+\(g_k\) does, and put \(g_n=g'''/\|g'''\|\). For \(\eta\) small,
+\(\|Q^*g_n\|\le\delta_n\). Let \(F\) be the closed span of
+\(g_2,g_4,\ldots\); then \(F^\perp\) contains \(g_1,g_3,\ldots\) and is
+infinite-dimensional. Renumber \(g_{2n}\) as \(g_n\); then
+\(\|Q^*g_n\|\le\delta_{2n}\le\delta_n\) if \((\delta_n)\) is decreasing.
+
+\emph{Coordinates.} Write \(X=H_0\oplus Y\) (an equivalent norm on a
+topological direct sum) with \(H_0\) a Hilbert space and \(Y\) separable;
+if \(Y\) is finite-dimensional the argument simplifies. Let
+\((y_n,f_n)\) be a Markushevich basis of \(Y\): \(f_m(y_n)=\delta_{mn}\),
+\(\operatorname{span}\{y_n\}\) dense, \(\{f_n\}\) total (Markushevich; such a basis exists in every separable Banach space). Let
+\(H=E_1\oplus E_2\) with \(E_2\) having orthonormal basis \((e_n)\), let
+\(V\) be a unitary with \(Ve_n=g_n\) and \(VE_1=F^\perp\), and let
+\(J\colon E_1\to H_0\) be an isomorphism. Put \(T=V^*QV\). Choose
+\(c_n>0\) with \(\sum c_n\|f_n\|<\infty\), and then \(\delta_n\) (above) with
+\(\sum\delta_n\|y_n\|/c_n<\infty\).
+
+\emph{The maps.} Define
+\[
+A(u\oplus y)=J^{-1}u\oplus\sum_n c_nf_n(y)e_n,\qquad
+B x=J P_1Tx\oplus\sum_n c_n^{-1}\ip{Tx}{e_n}y_n,
+\]
+where \(P_1\) is the orthogonal projection onto \(E_1\). Both series
+converge absolutely: \(|\ip{Tx}{e_n}|=|\ip{x}{V^*Q^*g_n}|\le\delta_n\|x\|\).
+\(A\) is injective because \(J^{-1}\) is and \(\{f_n\}\) is total.
+Since \(\sum_nc_nf_n(y_m)e_n=c_me_m\), we get
+\(ABx=P_1Tx+\sum_n\ip{Tx}{e_n}e_n=Tx\).
+
+\emph{\(B\) has dense range.} Let \((\varphi,\psi)\in H_0^*\oplus Y^*\)
+annihilate \(BH\). Write \(\varphi(Ju)=\ip{u}{a}\) with \(a\in E_1\) and
+\(\beta_n=c_n^{-1}\psi(y_n)\), so \(|\beta_n|\,\|T^*e_n\|\) is summable. Then
+\(\ip{Tx}{a}+\sum_n\beta_n\ip{Tx}{e_n}=0\) for all \(x\), that is,
+\(T^*a+\sum_n\overline{\beta_n}\,T^*e_n=0\). Applying \(V\):
+\(Q^*a'+\sum_n\overline{\beta_n}\,Q^*g_n=0\) with \(a'=Va\in F^\perp\).
+Since \(g_m\in QH\), let \(h_m=Q^{-1}g_m\). Pairing with \(h_m\) gives
+\(\ip{a'}{g_m}+\sum_n\overline{\beta_n}\ip{g_n}{g_m}=\overline{\beta_m}=0\),
+because \(a'\perp g_m\). Hence \(\beta=0\), \(Q^*a'=0\), \(a'=0\), and
+\(\psi(y_n)=0\) for all \(n\), so \(\psi=0\) and \(\varphi=0\).
+
+\emph{\(B\) is injective.} If \(Bx=0\), applying \(f_m\) to the second
+component gives \(\ip{Tx}{e_m}=0\) for all \(m\), and \(P_1Tx=0\); so
+\(Tx=0\) and \(x=0\).
+
+Lemma~\ref{lem:BA} now applies to \(AB=T\), which is transitive because
+it is unitarily equivalent to \(Q\) (that is, to \(Q-\lambda\)). So \(BA\),
+and hence \(S=BA+\lambda\), is transitive.
+
+\emph{Spectrum.} By Lemma~\ref{lem:BA}, \(\sigma(BA)\setminus\{0\}=
+\sigma(Q-\lambda)\setminus\{0\}\), and \(0\in\sigma(Q-\lambda)\). Also
+\(0\in\sigma(BA)\): otherwise \(B\) is onto, hence (being injective) an
+isomorphism, and \(A=B^{-1}(BA)\) is an isomorphism, so \(AB\) is invertible,
+a contradiction. Thus \(\sigma(BA)=\sigma(Q-\lambda)\) and
+\(\sigma(S)=\sigma(Q)\).
+\end{proof}
+
+\begin{remark}[Converse]\label{rem:converse}
+If \(A\colon X\to H\), \(B\colon H\to X\) are bounded and \(AB\) is not
+compact (for instance transitive: compact operators have invariant
+subspaces by Aronszajn--Smith), then \(AB\) is bounded below on an
+infinite-dimensional closed subspace \(H_1\) (a spectral subspace of
+\(|AB|\) for \([\varepsilon,\infty)\)). Injectivity and dense range are not
+needed here. Then \(B|_{H_1}\) is an
+isomorphism onto \(B H_1\), and \(B(AB|_{H_1})^{-1}P_{AB H_1}A\) is a bounded
+projection of \(X\) onto \(BH_1\cong\ell^2\). So a complemented copy of
+\(\ell^2\) is necessary for this route, and the theorem shows it is
+sufficient. In Corollary~\ref{cor:spaces}(1) the hypothesis is sharp for
+\(p\ne2\): otherwise \(\mathcal M=\bigoplus_k M_{n_k}\), \(L^p(\mathcal M)\) is
+an \(\ell^p\)-sum of finite-dimensional spaces, and every operator into
+\(\ell^2\) (\(p>2\)) or out of \(\ell^2\) (\(p<2\)) is compact.
+\end{remark}
+
+\section{Consequences}
+
+\begin{corollary}\label{cor:spaces}
+Suppose \(\ell^2\) carries a transitive operator (as claimed in
+\cite{Anthropic}). Then each of the following spaces carries a transitive
+operator, quasinilpotent when the input on \(\ell^2\) is quasinilpotent:
+\begin{enumerate}
+\item \(L^p(\mathcal M,\tau)\), \(1<p<\infty\), for every semifinite von
+Neumann algebra \(\mathcal M\) with separable predual that has a diffuse
+part or a type \(\mathrm I_\infty\) factor summand: Rademacher functions in a
+diffuse abelian subalgebra of a finite corner, with the trace-preserving
+conditional expectation and Khintchine's inequality, or a column of
+\(B(\ell^2)\), give a complemented \(\ell^2\). This includes \(L^p[0,1]\),
+\(L^p(R)\), \(L^p(R\bar\otimes B(\ell^2))\), \(L^p([0,1];S_p)\) and the
+Schatten classes \(S_p\). (It excludes \(\ell^p=L^p(\ell^\infty)\).)
+\item every separable rearrangement-invariant function space on \([0,1]\) in
+which the Rademacher projection is bounded; by the Rodin--Semenov criterion
+(\(G\subseteq X\subseteq G'\), with \(G\) the closure of \(L^\infty\) in
+\(\exp L^2\); Rodin--Semenov 1979, see Lindenstrauss--Tzafriri, vol.~II,
+Theorem~2.b.4) this includes every such space with Boyd indices strictly
+between \(1\) and \(\infty\), in particular the reflexive Orlicz spaces and
+\(L_{p,q}[0,1]\), \(1<p,q<\infty\);
+\item every separable space of the form \(\ell^2\oplus Z\), such as
+\(\ell^p\oplus\ell^2\) and \(c_0\oplus\ell^2\).
+\end{enumerate}
+\end{corollary}
+
+\begin{remark}
+The route fails for \(\ell^p\), \(p\ne2\) (Pitt's theorem makes every
+operator between \(\ell^p\) and \(\ell^2\) compact in one direction), and for
+\(L^1\): every operator \(A\colon L^1\to\ell^2\) is \(2\)-summing
+(Grothendieck), so for any \(B\colon\ell^2\to L^1\) the product \(AB\) is
+Hilbert--Schmidt, hence compact. The operators
+produced depend on \(X\); in particular, for \(L^p[0,1]\) they depend on
+\(p\). A single operator acting compatibly on all \(L^p[0,1]\), or on all
+separable rearrangement-invariant spaces including \(L^1\), as in
+\cite{Marshall}, does not follow from this argument. That single-operator
+statement, and the case \(p=1\), are what \cite{Marshall} adds beyond the
+present transfer.
+\end{remark}
+
+\begin{remark}[Quasinilpotent input]
+By \cite[Theorem 1.1 with \(p=2\)]{Marshall}, the operator there,
+restricted to \(L^2[0,1]\), is a quasinilpotent transitive contraction on a
+separable Hilbert space, so
+quasinilpotent outputs are available. We do not use any property of the
+\(\ell^2\) operator of \cite{Anthropic} beyond transitivity.
+\end{remark}
+
+\section*{Acknowledgements}
+The transfer was found and checked with the assistance of AI models
+(Claude, Anthropic; Codex, OpenAI), and the note was checked by AI-assisted referee reads; the author has reviewed the final text and takes responsibility for it.
+
+\begin{thebibliography}{9}
+\bibitem{Anthropic} Claude (Anthropic), \emph{A counterexample to the invariant subspace problem on $\ell^2$}, 2 December 2026, \url{https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces}.
+\bibitem{Marshall} L. Marshall, \emph{One operator without non-trivial closed invariant subspaces on every separable rearrangement-invariant space on $[0,1]$}, v3.0, December 2026, \url{https://github.com/LeeMarshall1113/isp-lp-reflexive}.
+\end{thebibliography}
+\end{document}
