@@ -151,7 +151,8 @@ If \(A\colon X\to H\), \(B\colon H\to X\) are bounded and \(AB\) is not
 compact (for instance transitive: compact operators have invariant
 subspaces by Aronszajn--Smith), then \(AB\) is bounded below on an
 infinite-dimensional closed subspace \(H_1\) (a spectral subspace of
-\(|AB|\) for \([\varepsilon,\infty)\)). Injectivity and dense range are not
+\(|AB|\) for \([\varepsilon,\infty)\); if \(H\) is not separable, take a
+separable infinite-dimensional closed subspace of it). Injectivity and dense range are not
 needed here. Then \(B|_{H_1}\) is an
 isomorphism onto \(B H_1\), and \(B(AB|_{H_1})^{-1}P_{AB H_1}A\) is a bounded
 projection of \(X\) onto \(BH_1\cong\ell^2\). So a complemented copy of
@@ -159,7 +160,14 @@ projection of \(X\) onto \(BH_1\cong\ell^2\). So a complemented copy of
 sufficient. In Corollary~\ref{cor:spaces}(1) the hypothesis is sharp for
 \(p\ne2\): otherwise \(\mathcal M=\bigoplus_k M_{n_k}\), \(L^p(\mathcal M)\) is
 an \(\ell^p\)-sum of finite-dimensional spaces, and every operator into
-\(\ell^2\) (\(p>2\)) or out of \(\ell^2\) (\(p<2\)) is compact.
+\(\ell^2\) (\(p>2\)) or out of \(\ell^2\) (\(p<2\)) is compact. This is
+Pitt's theorem for blocks of unbounded dimension, by a gliding hump: for
+\(p>2\), a non-compact \(U\) into \(\ell^2\) has a bounded weakly null
+sequence \(x_j\) with \(\|Ux_j\|\ge c>0\); passing to a subsequence, the
+\(x_j\) and the \(Ux_j\) are small perturbations of successive disjoint
+blocks, so \(\|\sum_{j\le N}x_j\|=O(N^{1/p})\) while
+\(\|\sum_{j\le N}Ux_j\|\ge c\sqrt N-O(1)\), impossible. For \(1<p<2\) apply
+this to the adjoint and use Schauder's theorem.
 \end{remark}
 
 \section{Consequences}
@@ -176,7 +184,8 @@ diffuse abelian subalgebra of a finite corner, with the trace-preserving
 conditional expectation and Khintchine's inequality, or a column of
 \(B(\ell^2)\), give a complemented \(\ell^2\). This includes \(L^p[0,1]\),
 \(L^p(R)\), \(L^p(R\bar\otimes B(\ell^2))\), \(L^p([0,1];S_p)\) and the
-Schatten classes \(S_p\). (It excludes \(\ell^p=L^p(\ell^\infty)\).)
+Schatten classes \(S_p\). (It excludes \(\ell^p=L^p(\ell^\infty)\),
+\(p\ne2\).)
 \item every separable rearrangement-invariant function space on \([0,1]\) in
 which the Rademacher projection is bounded; by the Rodin--Semenov criterion
 (\(G\subseteq X\subseteq G'\), with \(G\) the closure of \(L^\infty\) in
@@ -191,8 +200,10 @@ between \(1\) and \(\infty\), in particular the reflexive Orlicz spaces and
 
 \begin{remark}
 The route fails for \(\ell^p\), \(p\ne2\) (Pitt's theorem makes every
-operator between \(\ell^p\) and \(\ell^2\) compact in one direction), and for
-\(L^1\): every operator \(A\colon L^1\to\ell^2\) is \(2\)-summing
+operator between \(\ell^p\) and \(\ell^2\) compact in one direction), and for the
+classical \(L^1[0,1]\) (unlike the noncommutative \(L^1(B(\ell^2))=S_1\),
+which has a complemented Hilbert column): every operator
+\(A\colon L^1\to\ell^2\) is \(2\)-summing
 (Grothendieck), so for any \(B\colon\ell^2\to L^1\) the product \(AB\) is
 Hilbert--Schmidt, hence compact. The operators
 produced depend on \(X\); in particular, for \(L^p[0,1]\) they depend on
