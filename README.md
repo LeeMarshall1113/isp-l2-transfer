@@ -1,5 +1,7 @@
 # From ℓ² to every Banach space with a complemented Hilbert subspace: transitive operators by factorization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990976.svg)](https://doi.org/10.5281/zenodo.24990976)
+
 Lee Marshall. v1, dated 3 December 2026.
 
 Let X be a separable complex Banach space with a complemented subspace isomorphic to ℓ², and let Q be an operator on ℓ² with no non-trivial closed invariant subspace. The note constructs bounded injective A: X → ℓ² and B: ℓ² → X, with B of dense range, such that AB is unitarily equivalent to Q − λ for some λ in σ(Q). Then BA + λ has no non-trivial closed invariant subspace on X and has the same spectrum as Q.
@@ -11,3 +13,7 @@ Related: [isp-lp-reflexive](https://github.com/LeeMarshall1113/isp-lp-reflexive)
 The note was developed with the assistance of AI models (Claude, Anthropic; Codex, OpenAI) and checked by AI-assisted referee reads. The author has reviewed it and takes responsibility for it.
 
 Licence: CC BY 4.0.
+
+## How to cite
+
+Lee Marshall, see DOI [10.5281/zenodo.24990976](https://doi.org/10.5281/zenodo.24990976).
